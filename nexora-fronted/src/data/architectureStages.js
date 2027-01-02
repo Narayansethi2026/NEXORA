@@ -1,0 +1,38 @@
+export const architectureStages = [
+  {
+    id: 'ingest',
+    name: 'Edge ingest',
+    summary: 'Streams from sensors, APIs and event buses are normalized at the edge before they reach the core.',
+    latencyMs: 6,
+    throughput: 2400000,
+    throughputUnit: 'events/s',
+    nodes: ['Sensor gateway', 'Event bus', 'Schema normalizer'],
+  },
+  {
+    id: 'agents',
+    name: 'Agent mesh',
+    summary: 'Specialist agents plan, delegate and verify work with shared, policy-scoped memory.',
+    latencyMs: 14,
+    throughput: 185000,
+    throughputUnit: 'tasks/s',
+    nodes: ['Planner', 'Specialist pool', 'Verifier', 'Scoped memory'],
+  },
+  {
+    id: 'compute',
+    name: 'Compute fabric',
+    summary: 'A hybrid scheduler routes jobs to GPU clusters and quantum-inspired solvers.',
+    latencyMs: 38,
+    throughput: 42000,
+    throughputUnit: 'jobs/s',
+    nodes: ['Hybrid scheduler', 'GPU pool', 'Annealing solvers'],
+  },
+  {
+    id: 'ledger',
+    name: 'Governed ledger',
+    summary: 'Every decision is signed, replayable and reviewable by compliance teams.',
+    latencyMs: 9,
+    throughput: 120000,
+    throughputUnit: 'records/s',
+    nodes: ['Signer', 'Immutable log', 'Audit replay'],
+  },
+];
